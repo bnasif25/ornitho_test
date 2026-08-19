@@ -1,5 +1,6 @@
 # 🐦 Projet d’Automatisation des Tests – ornitho.com
 
+[![Playwright Tests](https://github.com/bnasif25/ornitho_test/actions/workflows/playwright.yml/badge.svg?branch=adding-CI)](https://github.com/bnasif25/ornitho_test/actions/workflows/playwright.yml)
 ![Playwright](https://img.shields.io/badge/Powered%20by-Playwright-blue.svg)
 ![License](https://img.shields.io/badge/Licence-MIT-green.svg)
 ![TypeScript](https://img.shields.io/badge/Langage-TypeScript-3178C6.svg)
